@@ -1,4 +1,7 @@
 # Tableau Data Visualization & Interactive Dashboards Portfolio
+![Tableau](https://img.shields.io/badge/Tableau-Desktop-E97627?style=flat)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-TSQL-CC2927?style=flat)
+![Data Visualization](https://img.shields.io/badge/Data%20Visualization-Interactive%20Dashboards-1F77B4?style=flat)
 
 A collection of end-to-end visual analytics workbooks built in **Tableau Desktop**. These projects demonstrate SQL Server and Excel data connectivity, Tableau calculated fields, geospatial mapping, multi-chart dashboard layouts, quick-filter panels, and interactive cross-sheet filter actions.
 
